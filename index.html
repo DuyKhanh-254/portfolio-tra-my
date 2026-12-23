@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lê Thị Trà My | Portfolio kỹ thuật số</title>
+<meta name="description" content="Portfolio môn Nhập môn Công nghệ số và Ứng dụng Trí tuệ nhân tạo của Lê Thị Trà My, ngành Ngôn ngữ và Văn hóa Nhật Bản, ULIS.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/fx.css">
+</head>
+<body>
+<a class="skip" href="#hop-qua">Đến hộp bài tập</a>
+<canvas id="snow" aria-hidden="true"></canvas>
+<nav aria-label="Điều hướng"><div class="crum"><a href="#chao">Giới thiệu</a><a href="#hop-qua">Hộp quà</a><a href="#tong-ket">Tổng kết</a></div></nav>
+<header class="cover" id="bia">
+  <h1 aria-label="Lê Thị Trà My" class="sh" id="name"></h1>
+  <p class="kraft crum torn">Lê Thị Trà My<span>Portfolio 2026: công nghệ số và trí tuệ nhân tạo</span></p>
+  <div class="note crum abs" style="left:2%;top:7%;--r:-7deg;font-size:27px;line-height:1.15;z-index:3">Mở quà<br>ra xem!</div>
+  <img class="stk" src="assets/scrap/img/toy3.webp" alt="" style="--w:15%;--r:-7deg;left:2%;bottom:3%"><img class="stk" src="assets/scrap/img/toy2.webp" alt="" style="--w:12%;--r:6deg;right:5%;top:3%"><img class="stk" src="assets/scrap/img/toy5.webp" alt="" style="--w:14%;--r:9deg;right:2%;bottom:5%">
+  <img class="stk" src="assets/scrap/img/toy1.webp" alt="" style="--w:9%;--r:-12deg;left:21%;top:2%"><img class="stk" src="assets/scrap/img/toy6.webp" alt="" style="--w:11%;--r:-6deg;right:21%;bottom:-2%"><img class="stk" src="assets/scrap/img/toy4.webp" alt="" style="--w:12%;--r:8deg;left:21%;bottom:-2%">
+  <img class="stk" src="assets/scrap/img/flame.webp" alt="" style="--w:6%;--r:12deg;left:2%;top:40%"><img class="stk" src="assets/scrap/img/read.webp" alt="" style="--w:8%;--r:14deg;right:20%;top:2%">
+</header>
+
+<main>
+<section class="wrap" id="chao"><div class="book">
+  <div class="tabs"><b class="crum" style="--k:var(--sun)">Giới thiệu</b></div>
+  <div class="pg mid" style="align-items:center;text-align:center">
+    <div class="pic" style="--w:min(330px,86%);--r:-4deg"><span class="tape" style="left:34%;top:-15px;--r:3deg"></span><img src="assets/img/tramy-vuong.webp" width="720" height="720" alt="Chân dung Lê Thị Trà My mặc áo dài trắng"><p style="font-size:32px;padding:10px 0 2px">はじめまして!</p></div>
+    <h2 style="margin-top:26px;font-size:46px">Lê Thị Trà My</h2><p class="sub">Ngôn ngữ và Văn hóa Nhật Bản, ULIS</p>
+    <p>MSSV 26041992, lớp VNU1001 QHF7</p>
+  </div>
+  <div class="pg mid">
+    <p>Mình là <em>Trà My</em>. Với mình, học tiếng Nhật không chỉ là nhớ từ và ngữ pháp mà còn là hiểu cách người Nhật cư xử qua lời nói, nên bài tìm kiếm học thuật mình chọn <em>kính ngữ keigo</em>.</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:24px;margin-top:28px;width:100%">
+      <div style="grid-column:1/-1"><h3>Mục tiêu học tập và định hướng</h3><ul><li>Dùng tiếng Nhật tự tin, đúng mực trong học tập và công việc</li><li>Tìm và đánh giá tài liệu học thuật bằng nhiều ngôn ngữ</li><li>Dùng AI làm trợ thủ học ngoại ngữ, không thay mình suy nghĩ</li></ul></div>
+      <div style="grid-column:1/-1"><h3>Mục tiêu của portfolio</h3><ul><li>Lưu lại quá trình và sản phẩm của cả sáu bài</li><li>Nhìn lại điều mình làm được và điều còn phải luyện</li></ul></div>
+    </div>
+    <img class="stk" src="assets/scrap/img/medal.webp" alt="" style="--w:70px;--r:-9deg;right:30px;bottom:24px">
+  </div>
+</div></section>
+
+<div class="strip sheet crum"><img src="assets/scrap/img/toy1.webp" alt="" class="toy" loading="lazy"><img src="assets/scrap/img/toy2.webp" alt="" class="toy" loading="lazy"><img src="assets/scrap/img/toy3.webp" alt="" class="toy" loading="lazy"><img src="assets/scrap/img/toy4.webp" alt="" class="toy" loading="lazy"><img src="assets/scrap/img/toy5.webp" alt="" class="toy" loading="lazy"><img src="assets/scrap/img/toy6.webp" alt="" class="toy" loading="lazy"></div>
+
+<section class="wrap" id="hop-qua"><div class="boxwrap">
+  <div class="boxhead">
+    <div><h2>Hộp quà sáu ngăn</h2><p>Mở nắp, rồi khui từng blindbox để xem mục tiêu, cách làm, sản phẩm và báo cáo PDF của mỗi bài.</p></div>
+    <div><output id="count" class="crum">Đã khui 0 / 6</output><button type="button" class="btn" id="openAll" hidden>Khui hết</button></div>
+  </div>
+  <div style="position:relative">
+    <ul class="tray" id="tray">
+    <li class="cell cell--1"><button type="button" class="blind" data-n="1" aria-haspopup="dialog">
+      <span class="blind__scene"><img src="assets/scrap/img/toy1.webp" alt="" class="toy"><span class="blind__box" aria-hidden="true"><i class="flap flap--l"></i><i class="flap flap--r"></i><b>?</b></span></span>
+      <strong>Bài 1. Tệp và thư mục</strong><small data-hint="Daruma kiên trì">Chạm để khui</small>
+    </button></li>
+    <li class="cell cell--2"><button type="button" class="blind" data-n="2" aria-haspopup="dialog">
+      <span class="blind__scene"><img src="assets/scrap/img/toy2.webp" alt="" class="toy"><span class="blind__box" aria-hidden="true"><i class="flap flap--l"></i><i class="flap flap--r"></i><b>?</b></span></span>
+      <strong>Bài 2. Tìm kiếm học thuật</strong><small data-hint="Cú tra cứu">Chạm để khui</small>
+    </button></li>
+    <li class="cell cell--3"><button type="button" class="blind" data-n="3" aria-haspopup="dialog">
+      <span class="blind__scene"><img src="assets/scrap/img/toy3.webp" alt="" class="toy"><span class="blind__box" aria-hidden="true"><i class="flap flap--l"></i><i class="flap flap--r"></i><b>?</b></span></span>
+      <strong>Bài 3. Viết prompt</strong><small data-hint="Mèo vẫy gọi">Chạm để khui</small>
+    </button></li>
+    <li class="cell cell--4"><button type="button" class="blind" data-n="4" aria-haspopup="dialog">
+      <span class="blind__scene"><img src="assets/scrap/img/toy4.webp" alt="" class="toy"><span class="blind__box" aria-hidden="true"><i class="flap flap--l"></i><i class="flap flap--r"></i><b>?</b></span></span>
+      <strong>Bài 4. Hợp tác trực tuyến</strong><small data-hint="Kokeshi chung đội">Chạm để khui</small>
+    </button></li>
+    <li class="cell cell--5"><button type="button" class="blind" data-n="5" aria-haspopup="dialog">
+      <span class="blind__scene"><img src="assets/scrap/img/toy5.webp" alt="" class="toy"><span class="blind__box" aria-hidden="true"><i class="flap flap--l"></i><i class="flap flap--r"></i><b>?</b></span></span>
+      <strong>Bài 5. Sáng tạo nội dung</strong><small data-hint="Cáo họa sĩ">Chạm để khui</small>
+    </button></li>
+    <li class="cell cell--6"><button type="button" class="blind" data-n="6" aria-haspopup="dialog">
+      <span class="blind__scene"><img src="assets/scrap/img/toy6.webp" alt="" class="toy"><span class="blind__box" aria-hidden="true"><i class="flap flap--l"></i><i class="flap flap--r"></i><b>?</b></span></span>
+      <strong>Bài 6. AI có trách nhiệm</strong><small data-hint="Shiba gác cổng">Chạm để khui</small>
+    </button></li>
+    </ul>
+    <button type="button" class="lid" id="lid"><img src="assets/scrap/img/toy3.webp" alt="" class="toy"><b>Chạm để mở hộp quà</b></button>
+  </div>
+</div></section>
+
+<div class="strip wall" aria-hidden="true"><div><img src="assets/img/b1-1.webp" alt="" loading="lazy"><img src="assets/img/b2-1.webp" alt="" loading="lazy"><img src="assets/img/b3-1.webp" alt="" loading="lazy"><img src="assets/img/b4-1.webp" alt="" loading="lazy"><img src="assets/img/b5-1.webp" alt="" loading="lazy"><img src="assets/img/b6-1.webp" alt="" loading="lazy"><img src="assets/img/b1-2.webp" alt="" loading="lazy"><img src="assets/img/b2-2.webp" alt="" loading="lazy"><img src="assets/img/b3-2.webp" alt="" loading="lazy"><img src="assets/img/b4-2.webp" alt="" loading="lazy"><img src="assets/img/b5-2.webp" alt="" loading="lazy"><img src="assets/img/b6-2.webp" alt="" loading="lazy"><img src="assets/img/b1-3.webp" alt="" loading="lazy"><img src="assets/img/b2-3.webp" alt="" loading="lazy"><img src="assets/img/b3-3.webp" alt="" loading="lazy"><img src="assets/img/b4-3.webp" alt="" loading="lazy"><img src="assets/img/b5-3.webp" alt="" loading="lazy"><img src="assets/img/b6-3.webp" alt="" loading="lazy"></div></div>
+
+<section class="wrap" id="tong-ket"><div class="book">
+  <div class="tabs"><b class="crum" style="--k:var(--mint)">Tổng kết</b></div>
+  <div class="pg mid" style="--c:var(--blue)">
+    <h2>Nhìn lại</h2><p class="sub">Sau sáu lần khui quà</p>
+    <h3>Cảm nhận</h3>
+    <p>Sáu bài đi từ thao tác với tệp đến chuyện đạo đức khi dùng AI. Mình thấy công cụ nào cũng cần người dùng biết mình đang muốn gì và tự chịu trách nhiệm với kết quả.</p>
+    <img class="stk" src="assets/scrap/img/toy2.webp" alt="" style="--w:120px;--r:7deg;right:40px;bottom:14px">
+  </div>
+  <div class="pg mid" style="--c:#2f9e4f">
+    <h3>Điều mình mang theo</h3>
+    <p>Sắp xếp tệp gọn gàng, chấm độ tin cậy của nguồn trước khi trích, viết prompt rõ vai trò và tiêu chí, công khai phần AI đã hỗ trợ.</p>
+    <h3 style="margin-top:26px">Thách thức</h3>
+    <p>Phân công nhóm qua tin nhắn dễ trôi mất việc, AI đôi khi trả lời chung chung hoặc thiếu dẫn chứng, chữ trong hình AI tạo ra cần soát lại.</p>
+  </div>
+</div></section>
+</main>
+
+<footer id="cam-on">
+  <h2 id="thanks" aria-label="Cảm ơn" class="sh"></h2>
+  <div class="call crum torn"><p>よいお年を! Cảm ơn bạn đã khui quà cùng mình.</p><p><a href="#bia">Về đầu sổ</a></p></div>
+  <img class="stk" src="assets/scrap/img/toy6.webp" alt="" style="--w:clamp(120px,17%,210px);--r:6deg;right:5%;bottom:4%">
+</footer>
+
+<dialog class="card" id="card" aria-labelledby="cTitle">
+  <div class="card__toy"><div id="cFig"></div><p id="cToy"></p></div>
+  <div class="card__info">
+    <p class="card__no" id="cNo"></p>
+    <h3 id="cTitle"></h3>
+    <dl id="cFacts"></dl>
+    <h4>Cách làm</h4>
+    <ol id="cSteps"></ol>
+    <h4>Sản phẩm và minh chứng</h4>
+    <div class="card__imgs" id="cImgs"></div>
+    <div class="card__actions"><button type="button" class="btn" id="cRead">Đọc báo cáo</button><a class="btn" id="cDl" download>Tải PDF</a></div>
+  </div>
+  <div class="card__nav"><button type="button" id="cPrev">‹ Bài trước</button><button type="button" id="cClose">Đóng</button><button type="button" id="cNext">Bài sau ›</button></div>
+</dialog>
+
+<dialog class="lb" id="lb" aria-label="Xem ảnh">
+  <img id="lbImg" src="" alt="">
+  <p id="lbCap"></p>
+  <div><button type="button" id="lbPrev">Ảnh trước</button><button type="button" id="lbNext">Ảnh sau</button><button type="button" id="lbClose">Đóng</button></div>
+</dialog>
+
+<dialog class="pv" id="pv" aria-labelledby="pvTitle">
+  <header class="pv__bar">
+    <h2 id="pvTitle"></h2>
+    <div class="pv__tools">
+      <output id="pvCount"></output>
+      <button type="button" id="pvOut" aria-label="Thu nhỏ">−</button><output id="pvZoom">100%</output><button type="button" id="pvIn" aria-label="Phóng to">+</button>
+      <a id="pvDl" download>Tải PDF</a>
+      <button type="button" id="pvClose" class="pv__close">Đóng</button>
+    </div>
+  </header>
+  <i class="pv__line"><b id="pvLine"></b></i>
+  <div class="pv__body"><nav class="pv__side" id="pvSide" aria-label="Các trang"></nav><div class="pv__pages" id="pvPages" tabindex="0"></div></div>
+</dialog>
+<template id="fig1"><img src="assets/scrap/img/toy1.webp" alt="Daruma kiên trì" class="toy"></template><template id="fig2"><img src="assets/scrap/img/toy2.webp" alt="Cú tra cứu" class="toy"></template><template id="fig3"><img src="assets/scrap/img/toy3.webp" alt="Mèo vẫy gọi" class="toy"></template><template id="fig4"><img src="assets/scrap/img/toy4.webp" alt="Kokeshi chung đội" class="toy"></template><template id="fig5"><img src="assets/scrap/img/toy5.webp" alt="Cáo họa sĩ" class="toy"></template><template id="fig6"><img src="assets/scrap/img/toy6.webp" alt="Shiba gác cổng" class="toy"></template>
+<script>window.BAI=[{"kind": "Máy tính và thiết bị ngoại vi", "short": "Tệp và thư mục", "title": "Thao tác quản lý tệp và thư mục", "toy": "Daruma kiên trì", "goal": "Tạo, đổi tên, sao chép, di chuyển, xóa và khôi phục tệp đúng cách trên Windows.", "tools": "File Explorer (Windows)", "result": "Thư mục thực hành với thư mục con TaiLieu và đủ mười hai thao tác.", "steps": ["Mở File Explorer, tạo thư mục thực hành và tệp GhiChu.txt rồi đổi tên.", "Tạo thư mục con TaiLieu, sao chép và cắt dán tệp vào đó.", "Xóa tạm, xóa vĩnh viễn bằng Shift + Delete và khôi phục từ Thùng rác."], "imgs": [["assets/img/b1-1.webp", "Tạo thư mục mới"], ["assets/img/b1-2.webp", "Sao chép tệp"], ["assets/img/b1-3.webp", "Ba mục sau khi tạo"], ["assets/img/b1-4.webp", "Xóa vĩnh viễn"]]}, {"kind": "Dữ liệu và thông tin", "short": "Tìm kiếm học thuật", "title": "Kính ngữ (keigo) trong tiếng Nhật: tìm và đánh giá tài liệu", "toy": "Cú tra cứu", "goal": "Thu thập và chấm độ tin cậy các nguồn về keigo, phục vụ việc dạy và học cho người Việt.", "tools": "VJOL, CiNii, University of Wollongong Research Online", "result": "12 tài liệu: 5 mức cao, 5 trung bình, 2 thấp, kèm danh mục tham khảo Harvard.", "steps": ["Đặt bốn câu hỏi nghiên cứu về phân loại, văn hóa, khó khăn và thay đổi của keigo.", "Tìm bằng từ khóa tiếng Việt, tiếng Nhật và tiếng Anh rồi lọc còn 12 tài liệu.", "Chấm theo tác giả, nơi xuất bản, phương pháp, trích dẫn và tính cập nhật."], "imgs": [["assets/img/b2-1.webp", "Mục tiêu và câu hỏi"], ["assets/img/b2-2.webp", "Bảng đánh giá"], ["assets/img/b2-3.webp", "Kết luận và tài liệu"]]}, {"kind": "Trí tuệ nhân tạo", "short": "Viết prompt", "title": "Xây dựng và đánh giá prompt cho tác vụ học tập", "toy": "Mèo vẫy gọi", "goal": "Thấy được độ rõ ràng, bối cảnh và tiêu chí đầu ra ảnh hưởng thế nào đến câu trả lời của AI.", "tools": "ChatGPT, Microsoft Word", "result": "9 prompt cho 3 tác vụ, bảng so sánh và cách khắc phục khó khăn.", "steps": ["Chọn ba tác vụ: tóm tắt, giải thích khái niệm, tạo câu hỏi ôn tập.", "Viết mỗi tác vụ ba bản: cơ bản, cải tiến và nâng cao.", "So sánh đầu ra, rút ra cấu trúc vai trò, nhiệm vụ, bối cảnh, đầu ra, tiêu chí."], "imgs": [["assets/img/b3-1.webp", "Prompt cơ bản: tóm tắt"], ["assets/img/b3-2.webp", "Giải thích hiệu ứng nhà kính"], ["assets/img/b3-3.webp", "Bộ câu hỏi ôn tập"]]}, {"kind": "Giao tiếp và hợp tác số", "short": "Hợp tác trực tuyến", "title": "Công cụ hợp tác trực tuyến cho dự án nhóm", "toy": "Kokeshi chung đội", "goal": "Dùng thành thạo công cụ cộng tác để làm video “Đặc sản vùng miền” cùng nhóm.", "tools": "Zalo, Google Docs, Google Drive", "result": "Video nhóm; phần của mình là lồng tiếng, xuất hiện và chỉnh sửa video.", "steps": ["Trao đổi ý tưởng và phân công trên Zalo.", "Cùng viết kịch bản trên Google Docs, lưu hình và video trên Google Drive.", "Thu âm, ghi hình, dựng video rồi xem lại nhiều lần để chỉnh."], "imgs": [["assets/img/b4-1.webp", "Lịch sử phiên bản tài liệu"], ["assets/img/b4-2.webp", "Thư mục Google Drive"], ["assets/img/b4-3.webp", "Màn hình dựng video"]]}, {"kind": "Sáng tạo nội dung số", "short": "Sáng tạo nội dung", "title": "Infographic “5 thói quen học tập hiệu quả”", "toy": "Cáo họa sĩ", "goal": "Làm một sản phẩm trực quan, dễ đọc, người học có thể áp dụng ngay.", "tools": "ChatGPT, Google Gemini, Canva AI", "result": "Infographic dọc tiếng Anh gồm năm thói quen.", "steps": ["ChatGPT đề xuất năm thói quen và câu chữ ngắn.", "Gemini bổ sung hành động cụ thể để đối chiếu.", "Canva AI dựng infographic, rồi xem lại chữ, bố cục và hình."], "imgs": [["assets/img/b5-1.webp", "Infographic hoàn chỉnh (AI tạo)"], ["assets/img/b5-2.webp", "Prompt với ChatGPT"], ["assets/img/b5-3.webp", "Prompt với Gemini"], ["assets/img/b5-4.webp", "Dựng trên Canva AI"]]}, {"kind": "Đạo đức và liêm chính", "short": "AI có trách nhiệm", "title": "Sử dụng AI có trách nhiệm trong học tập và nghiên cứu", "toy": "Shiba gác cổng", "goal": "Hiểu quy định của ULIS, làm một nhiệm vụ có AI hỗ trợ và đặt nguyên tắc cho mình.", "tools": "ChatGPT, Gemini", "result": "Bài viết ngắn tiếng Anh, infographic và bảy nguyên tắc cá nhân.", "steps": ["ChatGPT gợi ý bố cục và rà soát ngôn ngữ; mình chọn lọc và viết lại.", "Gemini tạo infographic; kiểm tra thông điệp và chữ.", "Phân tích ranh giới gian lận, độ chính xác, quyền tác giả và viết bộ nguyên tắc."], "imgs": [["assets/img/b6-1.webp", "Infographic nguyên tắc (AI tạo)"], ["assets/img/b6-2.webp", "Gợi ý bố cục bài viết"], ["assets/img/b6-3.webp", "Rà soát bản thảo"]]}];window.PAGES={"1":[[1093,1544],[1093,1544],[1093,1544],[1093,1544],[1093,1544],[1093,1544]],"2":[[1093,1544],[1093,1544],[1093,1544],[1093,1544],[1093,1544],[1093,1544],[1093,1544]],"3":[[1093,1544],[1093,1544],[1093,1544],[1093,1544],[1093,1544],[1093,1544],[1093,1544]],"4":[[1093,1544],[1093,1544],[1093,1544],[1093,1544],[1093,1544],[1093,1544],[1093,1544]],"5":[[1093,1544],[1093,1544],[1093,1544],[1093,1544],[1093,1544],[1093,1544],[1093,1544]],"6":[[1093,1544],[1093,1544],[1093,1544],[1093,1544],[1093,1544],[1093,1544]]}</script>
+<script src="js/main.js"></script>
+<script src="js/fx.js"></script>
+</body>
+</html>
