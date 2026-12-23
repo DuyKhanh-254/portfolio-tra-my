@@ -14,6 +14,7 @@
   }
   function fall(now) {
     const dt = Math.min((now - last) / 1000, 0.05); last = now;
+    if (document.querySelector('dialog[open]')) return requestAnimationFrame(fall);
     g.clearRect(0, 0, W, H);
     g.fillStyle = 'rgba(255,255,255,.7)';
     for (const f of flakes) {

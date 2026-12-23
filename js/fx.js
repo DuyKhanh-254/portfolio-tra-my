@@ -17,6 +17,9 @@
   $$('.sheet .toy').forEach((t, i) => t.style.setProperty('--t', `${i % 2 ? -8 : 8}deg`));
   if (calm) return;
 
+  const seen = new IntersectionObserver((list) => list.forEach((en) => en.target.classList.toggle('still', !en.isIntersecting)), { rootMargin: '120px' });
+  $$('.lights, #bia, main > section, .strip, footer').forEach((el) => seen.observe(el));
+
   const layer = document.createElement('div');
   layer.className = 'fx-layer'; layer.setAttribute('aria-hidden', 'true');
   document.body.append(layer);
