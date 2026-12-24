@@ -30,7 +30,7 @@
   const links = $$('body > nav a');
   const onScroll = () => {
     let active = '';
-    links.forEach((a) => { if ($(a.getAttribute('href')).getBoundingClientRect().top < innerHeight * 0.45) active = a.getAttribute('href'); });
+    links.forEach((a) => { if ($(a.getAttribute('href')).getBoundingClientRect().top < innerHeight * 0.45) active = a.getAttribute('href'); }); if (innerHeight + scrollY > document.documentElement.scrollHeight - 60) active = '#lien-he';
     links.forEach((a) => (a.getAttribute('href') === active ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current')));
   };
   addEventListener('scroll', onScroll, { passive: true });
